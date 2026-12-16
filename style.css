@@ -1,0 +1,58 @@
+.label {
+    letter-spacing: 4px;
+    line-height: 1.5;
+}
+
+.label_but_smaller {
+    line-height: 2;
+}
+
+.border_down {
+    border-bottom: 2px solid rgba(117, 24, 155, 0.35);
+}
+
+.box {
+    list-style-position: inside;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.text_link {
+    text-decoration: none;
+    color: rgb(155, 24, 155);
+}
+
+.text_link_no_cursor {
+    cursor: default;
+    text-decoration: none;
+    color: rgb(155, 24, 155);
+}
+
+.border {
+    margin: 0px;
+    padding: 0px;
+    border: 1px solid black;
+}
+
+.color_border {
+    margin: 0px;
+    padding: 0px;
+    border: 1px solid black;
+    border-color: rgb(117, 24, 155);
+}
+
+.background {
+    background: fixed;
+    background-repeat: repeat;
+    background-image: none;
+    background-color: black;
+}
+
+.front {
+    border: 2px solid rgb(117, 24, 155);
+    background: fixed;
+    background-color: rgba(53, 0, 77, 0.750);
+    background-repeat: no-repeat;
+    color: aliceblue;
+}
